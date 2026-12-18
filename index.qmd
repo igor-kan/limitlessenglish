@@ -1,0 +1,35 @@
+---
+title: "Limitless English"
+subtitle: "English learning without limits"
+page-layout: full
+listing:
+  contents: "posts/*/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: [date, title]
+  filter-ui: true
+  fields: [date, title, categories]
+---
+
+::: {.hero-banner}
+# Limitless English
+### English learning without limits
+:::
+
+::: {.callout-note}
+## About this archive
+This site mirrors the Substack publication [Limitless English](https://limitlessenglish.substack.com) and publishes each post in Quarto format, preserving the original essay and adding expanded material—code, equations, tables, and worked examples—that did not fit the newsletter format.
+:::
+
+## About
+
+A publication for learning and mastering English: vocabulary, grammar, reading, and deliberate practice.
+
+## What you will find
+
+- Vocabulary
+- Grammar
+- Reading practice
+- Speaking & listening
+- Writing
